@@ -1,0 +1,19 @@
+# Word / LibreOffice lock files and temp files
+~$*
+*.tmp
+.DS_Store
+__pycache__/
+*.py[cod]
+*.log
+*.bak
+
+# Local test and export files
+.env*
+*.cnf
+results/session.*
+results/demo.*
+project_db.????????
+
+*.sql.gz
+.env
+*.pem

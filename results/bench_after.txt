@@ -1,0 +1,22 @@
+# Benchmark - state: AFTER (5 optimisation indexes, harmful one removed)
+# host: MySQL 8.0.44 on a laptop (Windows)
+# data: 500,048 orders / 1,500,067 order lines
+# method: 1 untimed warm-up + 5 timed runs per query, median reported
+
+>> state=after runs=5 db=shop_lab
+query                                      result
+client/server round-trip (SELECT 1)        median     43 ms   (min 29, max 46, n=5)
+P1 customer history                        median     31 ms   (min 30, max 37, n=5)
+P2 month range                             median     30 ms   (min 29, max 31, n=5)
+P3 revenue per product                     median    454 ms   (min 450, max 460, n=5)
+P4 expensive lines                         median     83 ms   (min 79, max 86, n=5)
+P5 category price band                     median     32 ms   (min 29, max 33, n=5)
+P6a IN subquery                            median     29 ms   (min 28, max 32, n=5)
+P6b EXISTS subquery                        median     30 ms   (min 29, max 31, n=5)
+P6c JOIN rewrite                           median     30 ms   (min 27, max 31, n=5)
+P7a correlated aggregate                   median   2128 ms   (min 2095, max 2471, n=5)
+P7b CTE rewrite                            median   2142 ms   (min 2118, max 2149, n=5)
+P8a UNION                                  median    356 ms   (min 349, max 382, n=5)
+P8b UNION ALL                              median    322 ms   (min 318, max 328, n=5)
+P9 analytical view                         median    325 ms   (min 323, max 344, n=5)
+>> done. Paste these medians into report section 4.

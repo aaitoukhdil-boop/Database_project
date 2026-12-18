@@ -1,0 +1,6 @@
+# Negative result: index on a low-selectivity column (orders.status)
+# host: MySQL 8.0.44 on a laptop (Windows)
+# P8a = UNION, P8b = UNION ALL, median of 3 runs (ms)
+
+with idx_orders_status:    P8a=29  P8b=30
+without idx_orders_status: P8a=29  P8b=31

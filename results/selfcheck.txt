@@ -1,0 +1,34 @@
++----------------------------------------------------------------------+--------+
+| check_name                                                           | result |
++----------------------------------------------------------------------+--------+
+| schema: 11 project tables                                            | PASS   |
+| data: customers >= 30,030                                            | PASS   |
+| data: orders >= 500,048                                              | PASS   |
+| data: order_items >= 1,500,067                                       | PASS   |
+| data: bulk returns generated (> 5,000)                               | PASS   |
+| integrity: orders total_amount matches order_items                   | PASS   |
+| integrity: no orphan order lines                                     | PASS   |
+| integrity: no orphan payments                                        | PASS   |
+| integrity: no negative totals                                        | PASS   |
+| integrity: generated column line_total is consistent                 | PASS   |
+| query: division returns exactly customer 103                         | PASS   |
+| query: supplier division returns exactly supplier 1                  | PASS   |
+| query: NOT IN over a NULL column returns nothing (trap)              | PASS   |
+| query: NOT EXISTS finds orders without movements                     | PASS   |
+| query: seven curated products have no sales                          | PASS   |
+| integrity: synthetic stock is not represented as a reconciled ledger | PASS   |
+| integrity: returned/refunded states are coherent                     | PASS   |
+| inventory: bulk opening rows use positive IN quantities              | PASS   |
+| inventory: no negative product stock                                 | PASS   |
+| procedure: category report counts lines and reconciles revenue       | PASS   |
+| tests: trigger and concurrency regression suite passed               | PASS   |
+| tests: effective privileges verified as clerk and analyst            | PASS   |
+| query: INTERSECT yields one curated customer                         | PASS   |
+| constraints: all named CHECK constraints exist                       | PASS   |
+| constraints: 14 foreign keys exist                                   | PASS   |
+| views: 7 reporting views exist                                       | PASS   |
+| performance: 5 optimisation indexes exist                            | PASS   |
+| performance: harmful status index was removed                        | PASS   |
+| triggers: 4 stock and total-maintenance triggers exist               | PASS   |
+| routines: 2 stored procedures exist                                  | PASS   |
++----------------------------------------------------------------------+--------+

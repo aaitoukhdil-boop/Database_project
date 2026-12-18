@@ -1,0 +1,8 @@
++---------------------+--------+-----------------------------------------------------------------------------------------------+---------------------+
+| test_name           | result | details                                                                                       | tested_at           |
++---------------------+--------+-----------------------------------------------------------------------------------------------+---------------------+
+| 10_regression_tests | PASS   | 22 assertions: insert/update/delete/product replacement/totals/rollback/procedures            | 2026-12-17 16:04:30 |
+| 11_privileges       | PASS   | analyst view-only; clerk checked inserts and procedure; denied base tables/DELETE/date bypass | 2026-12-17 16:01:01 |
+| 12_concurrency      | PASS   | two sessions requesting 50 of stock 70: one placed, one rejected; final stock 20              | 2026-12-17 16:01:01 |
+| cursor_report       | PASS   | Cursor completed; verify counts and revenue with 07_selfcheck.sql                             | 2026-12-17 16:00:25 |
++---------------------+--------+-----------------------------------------------------------------------------------------------+---------------------+

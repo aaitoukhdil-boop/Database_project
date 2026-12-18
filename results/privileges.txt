@@ -1,0 +1,11 @@
+PASS  analyst reads reporting view
+PASS  analyst reads supplier coverage view
+PASS  analyst cannot read base orders
+PASS  clerk inserts through checked view
+PASS  clerk cannot insert outside checked date range
+PASS  clerk has no DELETE on orders
+PASS  clerk cannot read base products
+PASS  clerk invokes order procedure; it commits the order
+PASS  trigger rejects excessive quantity update
+test_name	result	details	tested_at
+11_privileges	PASS	analyst view-only; clerk checked inserts and procedure; denied base tables/DELETE/date bypass	2026-12-17 16:04:31

@@ -1,0 +1,5 @@
+Session A: rejected: only 20 in stock	NULL
+Session B: placed	999308
+PASS  stock remains 20; no overselling under concurrent requests
+test_name	result	details	tested_at
+12_concurrency	PASS	two sessions requesting 50 of stock 70: one placed, one rejected; final stock 20	2026-12-17 16:04:31

@@ -1,0 +1,106 @@
+[
+ [
+  1,
+  "1  Introduction"
+ ],
+ [
+  2,
+  "1.1  Database development"
+ ],
+ [
+  2,
+  "1.2  Database system development"
+ ],
+ [
+  2,
+  "1.3  Frontier research"
+ ],
+ [
+  1,
+  "2  Database applications"
+ ],
+ [
+  1,
+  "3  Specific application case"
+ ],
+ [
+  2,
+  "3.1  Requirements and scope"
+ ],
+ [
+  2,
+  "3.2  Conceptual design"
+ ],
+ [
+  2,
+  "3.3  Logical design and normalisation"
+ ],
+ [
+  3,
+  "3.3.1  Relation schemas (output of the logical design)"
+ ],
+ [
+  3,
+  "3.3.2  Normalisation and the one deliberate denormalisation"
+ ],
+ [
+  2,
+  "3.4  Physical design"
+ ],
+ [
+  3,
+  "3.4.1  Physical tables"
+ ],
+ [
+  3,
+  "3.4.2  Physical table definitions (DDL)"
+ ],
+ [
+  2,
+  "3.5  Query implementation"
+ ],
+ [
+  2,
+  "3.6  Views and security"
+ ],
+ [
+  2,
+  "3.7  Triggers for stock integrity"
+ ],
+ [
+  2,
+  "3.8  Stored procedures and transactions"
+ ],
+ [
+  1,
+  "4  Performance analysis"
+ ],
+ [
+  2,
+  "4.1  Method"
+ ],
+ [
+  2,
+  "4.2  Indexes that paid off"
+ ],
+ [
+  2,
+  "4.3  A rejected hypothesis"
+ ],
+ [
+  2,
+  "4.4  Rewrites and plan stability"
+ ],
+ [
+  2,
+  "4.5  Scaling limits"
+ ],
+ [
+  1,
+  "5  Conclusions"
+ ],
+ [
+  1,
+  "References"
+ ]
+]
